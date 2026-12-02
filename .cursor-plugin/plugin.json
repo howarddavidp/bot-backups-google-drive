@@ -1,0 +1,29 @@
+{
+  "name": "bot-backups-google-drive",
+  "displayName": "Bot Backups (Google Drive)",
+  "version": "1.0.0",
+  "description": "Weekly per-bot Grok Bot backups into Google Drive: one folder per bot, secrets excluded, only changed bots uploaded, quiet when nothing is new.",
+  "author": {
+    "name": "David Howard (Dave'O)"
+  },
+  "homepage": "https://github.com/howarddavidp/bot-backups-google-drive",
+  "repository": "https://github.com/howarddavidp/bot-backups-google-drive",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "backup",
+    "google-drive",
+    "grok-bot",
+    "per-bot",
+    "weekly",
+    "restore"
+  ],
+  "category": "productivity",
+  "tags": [
+    "backup",
+    "google-drive",
+    "grok-bot",
+    "per-bot"
+  ],
+  "skills": "./skills/"
+}
